@@ -1,5 +1,6 @@
 class Solution {
-    public void swap(int[] arr, int i, int j) {
+    public void swap(int[]arr , int i , int j)
+    {
         int temp = arr[i];
         arr[i] = arr[j];
         arr[j] = temp;
@@ -9,17 +10,24 @@ class Solution {
         int i = 0;
         while(i<n)
         {
-            if(arr[i]==i || arr[i]==n) i++;
-            else swap(arr , i , arr[i]);
+            if(arr[i]==i || arr[i]==n)
+            {
+                i++;
+            }
+            else
+            {
+                swap(arr , i , arr[i]);
+            }
         }
 
-        for(i = 0; i < n ; i ++ )
+        for(i=0;i<n;i++)
         {
-            if(arr[i]!=i) return i;
+            if(arr[i]!=i)
+            {
+                return i;
+            }
         }
-
 
         return n;
-        
     }
 }
